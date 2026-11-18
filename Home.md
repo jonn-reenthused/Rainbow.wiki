@@ -14,6 +14,12 @@ There are docs in the /docs folder - generated using an LLM i'm afraid, it had b
 
 ### Prerequisites
 
-* [Flutter](https://docs.flutter.dev/install) for the main IDE and compiler.
+* [Flutter](https://docs.flutter.dev/install) for the main IDE and compiler. (only needed if you download the source package)
 * [Pasmo](https://pasmo.speccy.org/) for the Speccy, MSX and Amstrad
 * [CC65](https://cc65.github.io/) for the C64.
+
+### Settings
+
+Set location of compilers and emulators. Special keys can be sent into emulators for auto-launching
+
+<img width="912" height="744" alt="Screenshot 2026-11-18 at 23 57 15" src="https://github.com/user-attachments/assets/537c8a00-841c-4ce4-b871-7ade72d812cb" />
