@@ -274,7 +274,7 @@ window.
 
 ```basic
 TILESET "tiles"                 ' bind a .rbt tileset (rebidable any time)
-TILEMAP "level"                 ' bind a .rbm map (rebidable — e.g. next level)
+TILEMAP "level"                 ' bind a .rbm map (rebindable — e.g. next level)
 TILEMAP VIEW x, y, w, h         ' viewport in tile cells on screen
 TILEMAP CAMERA cx, cy           ' map-space top-left of the view
 TILEMAP DRAW                    ' draw whole view
